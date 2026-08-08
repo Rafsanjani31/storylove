@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Romantic Birthday Website & Visual Editor",
+  "description": "Exclusive interactive romantic birthday gift website with passcode lock, gift opening animation, digital bouquet, polaroids, story timeline, playlist, gratitude jar, and live visual code editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

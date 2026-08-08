@@ -1,0 +1,241 @@
+import { RomanticWebsiteConfig } from '../types';
+
+export const defaultConfig: RomanticWebsiteConfig = {
+  general: {
+    recipientName: "DiarLaula",
+    recipientNickname: "Raff",
+    romanticTitle: "Cintaku",
+    senderName: "Zephyr",
+    birthdayDate: "20 FEBRUARI",
+    passcode: "250203",
+    passcodeHint: "tanggal ulang tahunmu 💕",
+    passcodeTitle: "Untuk DiarLaula, Cintaku",
+    giftInstruction: "Ketuk kotak hadiah untuk membukanya 🎁",
+    themeColor: "velvet-purple",
+  },
+  birthdayWishModal: {
+    title: "Untukmu Sayang!",
+    message: "DiarLaula yang paling istimewa 🌸",
+    footerText: "- DENGAN CINTA YANG TIDAK PERNAH HABIS -",
+  },
+  bouquet: {
+    title: "Digital Bouquet",
+    subtitle: "Setiap bunga menyimpan pesan kecil untukmu",
+    instruction: "Ketuk salah satu bunga untuk membaca pesannya 🌸",
+    flowers: [
+      {
+        id: "f1",
+        name: "Bunga Matahari",
+        flowerType: "sunflower",
+        color: "#FBBF24",
+        quote: "Senyummu seperti bunga matahari, selalu menghadap cahaya dan menghangatkan sekitarnya.",
+      },
+      {
+        id: "f2",
+        name: "Anggrek Ungu",
+        flowerType: "orchid",
+        color: "#C084FC",
+        quote: "Seperti anggrek yang tumbuh perlahan namun istimewa, begitu juga caramu mencintai.",
+      },
+      {
+        id: "f3",
+        name: "Kembang Sepatu",
+        flowerType: "hibiscus",
+        color: "#F43F5E",
+        quote: "Kamu seperti kembang sepatu yang mekar penuh — selalu cerah, selalu memikat.",
+      },
+      {
+        id: "f4",
+        name: "Mawar Merah",
+        flowerType: "rose",
+        color: "#FB7185",
+        quote: "Setiap kelopak ini menyimpan satu alasan kenapa aku jatuh cinta padamu.",
+      },
+      {
+        id: "f5",
+        name: "Daisy Putih",
+        flowerType: "daisy",
+        color: "#FDE047",
+        quote: "Kehadiranmu menghadirkan kedamaian dan keceriaan di setiap hariku.",
+      },
+    ],
+  },
+  letter: {
+    title: "A LETTER FOR YOU",
+    date: "20 FEBRUARI 2026",
+    greeting: "DiarLaula-ku tersayang, 🌸",
+    paragraphs: [
+      "SAYANG",
+      "Kamu itu lucu, kadang suka marah tanpa aku tahu apa sebabnya, bikin aku bingung harus mulai dari mana buat nenangin kamu. Tapi anehnya, di balik semua itu, kamu justru jadi orang yang paling aku rindukan. Setiap ngobrol sama kamu rasanya selalu ada tempat untuk pulang, tempat di mana aku bisa jadi diri sendiri tanpa harus pura-pura kuat. Kamu adalah rumah buat aku, bukan karena kamu sempurna, tapi karena setiap kali bersamamu, hati ini selalu merasa nyaman. Semoga nanti, kalau kamu lagi marah, ingat ya... ada seseorang yang nggak pernah lelah buat tetap memilih kamu, mendengarkan semua ceritamu, dan mencintaimu, bahkan di saat kamu sedang jadi versi paling menyebalkan sekalipun. ❤️"
+      
+    ],
+    ps: "M.R. - Aku akan selalu ada untukmu, hari ini, esok, dan selamanya 🌸",
+    signature: "Dengan sepenuh cinta, Zephyr",
+  },
+  photos: {
+    title: "Our Photo Memories",
+    subtitle: "Setiap gambar menyimpan cerita yang indah",
+    items: [
+      {
+        id: "p1",
+        url: "/photos/foto1.jpeg",
+        caption: "MANISSS BANGETTT",
+        rotation: -2,
+      },
+      {
+        id: "p2",
+        url: "/photos/foto2.jpg",
+        caption: "lucu bangett kamu menyatu dengan alam 🌷",
+        rotation: 3,
+      },
+      {
+        id: "p3",
+        url:"/photos/foto3.jpeg",
+        caption: "ini pas waktu di pantai kamu cantik bangettt 🌊",
+        rotation: -4,
+      },
+      {
+        id: "p4",
+        url: "/photos/foto4.jpeg",
+        caption: "Senyum yang tak pernah aku lupakan ✨",
+        rotation: 2,
+      },
+    ],
+  },
+  timeline: {
+    title: "Our Story",
+    subtitle: "Setiap babak kecil yang membentuk cerita kita berdua",
+    milestones: [
+      {
+        id: "t1",
+        date: "PERTEMUAN PERTAMA",
+        badge: "TITIK AWAL",
+        title: "Pertemuan Yang Tak Pernah Direncanakan",
+        content: "Tidak ada satu pun dari kita yang menyangka hari biasa itu akan berubah menjadi awal dari segalanya. Tanpa rencana, tanpa firasat apa-apa, semesta mempertemukan Aku dan kamu begitu saja — dan entah kenapa, dari sekian banyak orang yang pernah Aku temui, hanya kamu yang berhasil membuat waktu terasa berjalan lebih lambat.",
+        icon: "sparkles",
+      },
+      {
+        id: "t2",
+        date: "LARUT MALAM",
+        badge: "MALAM-MALAM PANJANG",
+        title: "Percakapan Yang Tak Pernah Terasa Cukup",
+        content: "Setelah pertemuan itu, obrolan kita seakan tidak pernah mau berhenti. Satu pesan berbalas pesan lain, satu topik berlanjut ke topik lainnya, sampai jam di layar menunjukkan angka yang seharusnya membuat kita tidur. Dari situ, Aku sadar — ini bukan sekadar obrolan biasa.",
+        icon: "chat",
+      },
+      {
+        id: "t3",
+        date: "RASA UNTUKMU",
+        badge: "GETAR PERTAMA",
+        title: "Saat Rasa Itu Diam-diam Tumbuh",
+        content: "Ada satu titik di mana Aku sadar, perasaan ini sudah tidak bisa lagi disebut sekadar suka pada teman biasa. Setiap kali namamu muncul di layar, ada sesuatu yang terasa berbeda — jantung yang berdebar tanpa alasan jelas, senyum yang muncul tanpa diminta.",
+        icon: "flame",
+      },
+      {
+        id: "t4",
+        date: "UNGKAPAN HATI",
+        badge: "KEBERANIAN CINTA",
+        title: "Pengakuan Yang Mengubah Segalanya",
+        content: "Butuh waktu, butuh keberanian yang dikumpulkan sedikit demi sedikit, sampai akhirnya Aku memutuskan untuk berhenti memendam dan mulai berbicara secara jujur. Tangan gemetar saat mengetik, dihapus lagi, ditulis ulang berkali-kali...",
+        icon: "heart",
+      },
+      {
+        id: "t5",
+        date: "BERSAMA SELALU",
+        badge: "BERTUMBUH BERSAMA",
+        title: "Melewati Hari Demi Hari Bersama",
+        content: "Tidak semua hari berjalan mulus — ada masa-masa canggung, ada kesalahpahaman kecil, ada hari-hari sulit yang membuat kita sama-sama belajar bagaimana caranya saling memahami. Tapi setiap tantangan itu selalu mempererat ikatan kita.",
+        icon: "plant",
+      },
+      {
+        id: "t6",
+        date: "SELAMANYA",
+        badge: "UNTUK SELAMANYA",
+        title: "Rumah Yang Kutemukan Dalam Dirimu",
+        content: "Sampai di titik ini, Aku semakin yakin bahwa kamu bukan sekadar orang yang kebetulan hadir dalam hidup ini, tapi rumah yang paling nyaman untuk pulang, di hari baik maupun hari yang berat sekalipun.",
+        icon: "home",
+      },
+    ],
+  },
+  playlist: {
+    title: "Our Playlist",
+    subtitle: "Lagu-lagu yang selalu mengingatkan aku padamu",
+    tracks: [
+      {
+        id: "s1",
+        title: "Soledad",
+        artist: "WestLife",
+        url: "/music/soledad.mp3",
+        duration: "3.31",
+        iconColor: "#EC4899",
+      },
+      {
+        id: "s2",
+        title: "Rahasia Hati",
+        artist: "Element",
+        url: "/music/rahasia-hati.mp3",
+        duration: "3:24",
+        iconColor: "#A855F7",
+      },
+      {
+        id: "s3",
+        title: "Risk It ALl",
+        artist: "Eruno Mars",
+        url: "/music/all-risk.mp3",
+        duration: "3:12",
+        iconColor: "#F43F5E",
+      },
+    ],
+  },
+  gratitudeJar: {
+    title: "Reasons I'm Grateful To Know You",
+    subtitle: "Kocok toples dan ambil sebuah catatan 🏺",
+    buttonText: "Kocok toplesnya 🎲",
+    notes: [
+      {
+        id: "g1",
+        text: "Aku bersyukur untuk setiap lelucon konyol yang kamu ceritakan, setiap tawa yang kita bagi, setiap momen bersamamu.",
+        color: "#FDF2F8",
+      },
+      {
+        id: "g2",
+        text: "Terima kasih selalu mendengarkan. Selalu ada. Selalu menjadi dirimu sendiri.",
+        color: "#F3E8FF",
+      },
+      {
+        id: "g3",
+        text: "Dunia ini lebih beruntung dengan kehadiranmu. Dan begitu pula aku.",
+        color: "#ECFDF5",
+      },
+      {
+        id: "g4",
+        text: "Senyummu punya kekuatan magis untuk membuat hari paling berat sekalipun terasa lebih ringan.",
+        color: "#FFFBEB",
+      },
+      {
+        id: "g5",
+        text: "Kebaikan hatimu kepada siapapun di sekitarmu selalu membuatku kagum dan merasa bangga mencintaimu.",
+        color: "#EFF6FF",
+      },
+      {
+        id: "g6",
+        text: "Terima kasih telah mengajarkan aku artinya sabar, menerima, dan mencintai tanpa syarat.",
+        color: "#FDF2F8",
+      },
+      {
+        id: "g7",
+        text: "Setiap kenangan manis yang kita buat bersama adalah harta paling berharga yang selalu aku simpan rapat di hati.",
+        color: "#F5F3FF",
+      },
+      {
+        id: "g8",
+        text: "Di antara miliaran manusia di bumi, aku selalu bersyukur semesta memilih aku untuk melangkah di sisimu.",
+        color: "#FEF2F2",
+      },
+    ],
+  },
+  footer: {
+    title: "Thank You, For everything.",
+    message: "Halaman ini hanyalah cara kecil untuk menunjukkan betapa besar artimu bagiku. Tidak ada kata atau bunga digital yang cukup untuk menggambarkan rasa syukur ini — tapi aku harap senyummu hari ini sedikit lebih lebar karenanya.\n\nSayang. Semoga hari-hari ini membawa lebih banyak tawa, lebih banyak cerita, dan lebih banyak alasan untuk bersyukur — sama seperti yang kamu berikan padaku setiap hari.",
+    signature: "Selalu milikmu, M.R — 20 Februari · DENGAN CINTA",
+  },
+};
